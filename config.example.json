@@ -1,0 +1,11 @@
+{
+  "hostname": "ps5",
+  "allowFrom": "own",
+  "blockedPorts": [9021, 8084],
+  "udpPorts": [9295, 9296, 9297, 9302],
+  "acceptRoutes": false,
+  "httpProxyAddr": "",
+  "checkUpdates": true,
+  "priority": "",
+  "verbose": false
+}

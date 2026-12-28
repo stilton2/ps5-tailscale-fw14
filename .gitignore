@@ -1,0 +1,4 @@
+*.elf
+out/
+.env
+*.key
